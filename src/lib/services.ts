@@ -1,0 +1,1 @@
+export const popularServices = ["Electricista","Fontanero","Pintor","Albañil","Aire acondicionado","Carpintero","Cerrajero","Limpieza","Jardinería","Mudanzas","Resina y microcemento","Estuco veneciano"];

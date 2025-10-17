@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "pros": "Profesionales",
+    "reviews": "Reseñas",
+    "how": "Cómo funciona"
+  },
+  "cta": { "post": "Publicar trabajo" },
+
+  "hero": {
+    "title": "Encuentra profesionales verificados cerca de ti",
+    "subtitle": "Describe tu necesidad, recibe presupuestos y lee reseñas reales.",
+    "badges": "✔ Verificados · ⛑ Seguro · ★ Reseñas reales"
+  },
+
+  "search": {
+    "placeholder": {
+      "q": "¿Qué necesitas? Ej: Electricista",
+      "where": "Ciudad o código postal"
+    },
+    "button": "Buscar"
+  },
+
+"home": {
+    "popular": {
+      "title": "Servicios populares",
+      "subtitle": "Lo más buscado por los usuarios esta semana"
+    },
+    "how": "Cómo funciona",
+    "featured": {
+      "title": "Profesionales destacados",
+      "subtitle": "Calificaciones altas y respuesta rápida"
+    },
+    "reviews": "Opiniones de clientes"
+  },
+
+  "how": {
+    "1": { "title": "Cuéntanos qué necesitas", "desc": "Describe tu trabajo en menos de 1 minuto." },
+    "2": { "title": "Compara presupuestos", "desc": "Recibe ofertas de profesionales verificados." },
+    "3": { "title": "Contrata con confianza", "desc": "Lee reseñas reales y decide sin presión." }
+  },
+
+  "footer": {
+    "tagline": "Encuentra profesionales verificados cerca de ti.",
+    "company": "Empresa",
+    "support": "Soporte",
+    "legal": "Legal",
+    "about": "Nosotros",
+    "blog": "Blog",
+    "careers": "Trabaja con nosotros",
+    "help": "Centro de ayuda",
+    "contact": "Contacto",
+    "security": "Seguridad",
+    "privacy": "Privacidad",
+    "terms": "Términos"
+  }
+}
